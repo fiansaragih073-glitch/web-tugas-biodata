@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-12">
+  <title>CONTOH WEBSITE</title>
+  <subtitle>TUGAS PENGANTAR TEKNOLOGI INFORMASI</subtitle>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #5896d3;
+    }
+    header {
+      background: #2c3e50;
+      padding: 28px;
+      color: white;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 30px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    nav button:hover {
+      background: #05a871;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 700px;
+      margin: auto;
+      display: none;
+    }
+    .card.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>WEBSITE PRIBADI</h1>
+</header>
+
+<nav>
+  <button onclick="showTab('beranda')">Beranda</button>
+  <button onclick="showTab('profil')">Profil</button>
+  <button onclick="showTab('pendidikan')">Pendidikan</button>
+  <button onclick="showTab('kontak')">Kontak</button>
+</nav>
+
+<div class="container">
+
+  <div id="beranda" class="card active">
+    <h2>Selamat Datang</h2>
+    <p>Ini adalah web data diri saya.</p>
+  </div>
+
+  <div id="profil" class="card">
+    <h2>BIODATA</h2>
+    <p><b>Nama:</b> FIAN OWEN SARAGIH</p>
+    <p><b>Prodi:</b> TEKNIK KOMPUTER A SIANG</p>
+    <p><b>Hobi:</b> BERMAIN MUSIK, BERNYANYI</p>
+  </div>
+
+  <div id="pendidikan" class="card">
+    <h2>Pendidikan</h2>
+    <ul>
+      <li>SD: SDN UGGULAN PEMATANG RAYA</li>
+      <li>SMP: SMPN 1 RAYA</li>
+      <li>SMA/SMK: SMKN 1 RAYA</li>
+    </ul>
+  </div>
+
+  <div id="kontak" class="card">
+    <h2>Kontak</h2>
+    <p>Email: fiansaragih073@gmail.com</p>
+    <p>WhatsApp: 083877093993</p>
+  </div>
+
+</div>
+
+<script>
+  function showTab(tabId) {
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => card.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
